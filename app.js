@@ -13,8 +13,10 @@ function increment() {
 incrementBtn.addEventListener("click", increment)
 
 function decrement() {
-    count--
-    display.innerText = count
+    if (count > 0) {
+        count--
+        display.innerText = count
+    }
 }
 decrementBtn.addEventListener("click", decrement)
 
